@@ -1,0 +1,25 @@
+📈 Excel Dashboard Project
+
+Description:
+This Excel dashboard is designed to analyze and visualize business data using
+built-in Excel tools. The project focuses on creating clear, interactive, and
+easy-to-understand reports.
+
+Tools & Features Used:
+- Microsoft Excel
+- Pivot Tables
+- Pivot Charts
+- Slicers
+- Formulas (SUMIFS, IF, VLOOKUP/XLOOKUP)
+- Vlookup
+-Charts
+
+Dashboard Highlights:
+- Monthly and yearly performance analysis
+- Category-wise and region-wise breakdown
+- Interactive slicers for filtering data
+- Automated calculations using formulas
+
+Purpose:
+To strengthen Excel-based analytics skills while pursuing a FinTech course and
+to build a strong foundation for data-driven decision making.
